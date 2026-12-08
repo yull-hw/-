@@ -1,0 +1,20 @@
+Chromium 380px viewport: 각 HTML을 독립적으로 로드하여 기본값, 입력 최소/최대, 초기화, 가로 overflow 및 JS 오류 점검. 아래 로그의 False는 overflow 없음, RESET True는 기본값 복귀 성공.
+
+1 2 False 격자 불일치율 | 2.4743% | 완전 정합 변형 | 압축 RESET True
+2 1 False 허용 피크 수 | 6 | 첫 피크 | 28.442° RESET True
+3 3 False 임계 반경 (nm) | 13.6 | 장벽 (eV) | 967.13 RESET True
+4 3 False 형상인자 | 0.15625 | 균일 장벽 (eV) | 967.13 | 이종 장벽 (eV) | 151.11 | 곡률 반경 | 13.6 nm RESET True
+5 2 False 최대 온도 (K) | 1270 | 현재 J/Jmax | 1 RESET True
+6 2 False Ds (m²/s) | 3.567e-10 | τs (s) | 0.015831 | xs (nm) | 2376.3 | λ (nm) | 29.793 | xs/λ | 79.761 RESET True
+7 2 False Nv/N | 2.735e-4 | Nv (m⁻³) | 2.188e+25 | 원자 약 n개당 공공 1개 | 3656.6 RESET True
+8 2 False 기하 조건 | 가능 | Schmid 인자 | 0.5 | 항복응력 (MPa) | 2 RESET True
+9 2 False BCF 상대 속도 | 0.083005 | 2D 상대 속도 | 3.376e-7 | r* (nm) | 3.6527 | y₀ (nm) | 45.901 | 영역 | 고과포화도 RESET True
+10 2 False λ (nm) | 28.647 | 스텝 밀도 (nm⁻¹) | 0.034907 | xs/λ | 0.34907 | 경향 | 섬 핵생성 위험 RESET True
+11 2 False 최소 폭 | 0.99883 | 최대 폭 | 1.0012 | 평균 폭 | 1 RESET True
+12 3 False 현재 상 | α + L | 전체 조성 | 4 wt% Cu | 온도 | 620 °C | α 조성 / 질량분율 | 1.58 / 81.356% | L 조성 / 질량분율 | 14.56 / 18.644% RESET True
+13 3 False 현재 상 | α + L | 전체 조성 | 70 wt% Ag | 온도 | 780.75 °C | α 조성 / 질량분율 | 7.3115 / 1.6628% | L 조성 / 질량분율 | 71.06 / 98.337% RESET True
+14 3 False 온도 | 620 °C | Cα | 1.58 | CL | 14.56 | C₀ (wt%) | 4 | α 질량분율 | 81.356% | L 질량분율 | 18.644% | 질량보존 C₀ | 4 | 상률 F | 1 RESET True
+ERRORS []
+
+Step bunching p+=0.3, 초기 요동 0.05: 최소 0.15523, 최대 2.8778, 평균 1.0. p+=0.7: 최소 0.99883, 최대 1.0012. 작은 폭의 수치 안정성을 위해 명목 dt 안에서 Euler 하위 스텝을 사용.
+FactSage 웹 실습은 제공 자료의 알려진 지점과 그래프 판독값 사이 보간 모델이며 실제 데이터베이스 계산 아님. 실제 GitHub Pages 배포 및 QR은 미실행.
